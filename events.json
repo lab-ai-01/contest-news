@@ -159,5 +159,57 @@
     "title": "2026 NextWave：AI 法創黑客松",
     "url": "https://aiscuclub.github.io/nextweave2026/",
     "id": "c45d6d61f1cc0fc64420f3a06cf7bf12560f7809"
+  },
+  {
+    "title": "Cardif InsurHack 第四屆法國巴黎人壽校園黑客松商業競賽",
+    "start": "2026-12-24T17:00:00+08:00",
+    "end": "2026-12-24T18:00:00+08:00",
+    "location": "線上徵件（決賽地點依主辦公告）",
+    "description": "主辦：法商法國巴黎人壽保險台灣分公司（協辦：獎金獵人）。複賽徵件 2026-12-07 12:00 至 2026-12-24 17:00。對象：全台大專院校大一至碩二，1-5 人組隊。總獎金 NT$150,000（金 70,000／銀 50,000／銅 30,000）。費用：頁面未列報名費（請以主辦公告為準）。報名截止：2026-12-24 17:00。來源：https://bhuntr.com/tw/competitions/2026_cardif_insurhack",
+    "url": "https://bhuntr.com/tw/competitions/2026_cardif_insurhack",
+    "id": "0f56ed615d4d2ace636fed88146e48ee415af5ce",
+    "free": false,
+    "added": "2026-12-07",
+    "img": null,
+    "deadline": "2026-12-24"
+  },
+  {
+    "title": "2027 TSMC IT CareerHack 第8屆台積電校園黑客松",
+    "start": "2026-12-27T23:00:00+08:00",
+    "end": "2026-12-27T23:59:00+08:00",
+    "location": "線上初賽；Hack Day 台北南港經貿大樓（TFC）",
+    "description": "主辦：台積電 IT。線上報名截止 2026-12-27；初試 Coding 截止 2026-12-30 23:59；複試 2027-01-11～01-21；Hack Day 2027-02-12～02-13 於台北南港經貿大樓（TFC）。對象：大專二年級以上、研究生及 2026 應屆畢業生，4 人組隊。費用：頁面未列報名費（請以主辦公告為準）。報名截止：2026-12-27。來源：https://bhuntr.com/tw/competitions/5y65s67d4cen0lu3ew",
+    "url": "https://bhuntr.com/tw/competitions/5y65s67d4cen0lu3ew",
+    "id": "0d04cf7f85afc12b974ca986e72a5bc7e8260a42",
+    "free": false,
+    "added": "2026-12-07",
+    "img": null,
+    "deadline": "2026-12-27"
+  },
+  {
+    "title": "國科會 FITI 創新創業激勵計畫 2027-1 梯次",
+    "start": "2026-12-30T12:00:00+08:00",
+    "end": "2026-12-30T13:00:00+08:00",
+    "location": "線上申請（培訓地點依主辦公告）",
+    "description": "主辦：國科會 FITI 創新創業激勵計畫（執行：國研院科政中心）。徵件 2026-10-21 15:00 至 2026-12-30 12:00。入選提供 6 個月商業培訓，傑出團隊可獲 100 萬元種子資金。線上申請。費用：頁面未列報名費（請以主辦公告為準）。報名截止：2026-12-30 12:00。來源：https://bhuntr.com/tw/competitions/03hahv3x57dbow5oli",
+    "url": "https://bhuntr.com/tw/competitions/03hahv3x57dbow5oli",
+    "id": "23ca2e4fccdb5df31eb2d87f12dc01932b6f6a01",
+    "free": false,
+    "added": "2026-12-07",
+    "img": null,
+    "deadline": "2026-12-30"
+  },
+  {
+    "title": "2026 全國大專院校暨高中職創意創新創業管理個案專題競賽",
+    "start": "2026-12-25T00:00:00+08:00",
+    "end": "2026-12-25T01:00:00+08:00",
+    "location": "書面審查（線上報名）",
+    "description": "主辦：中華人文科技創新國際學會。徵件 2026-11-25 00:00 至 2026-12-25 00:00；得獎公布 2026-12-29。對象：2-6 人組隊＋指導老師，書面審查。報名費 NT$1,000。獎金 3,000／2,000／1,000。報名截止：2026-12-25 00:00。來源：https://bhuntr.com/tw/competitions/de3vo3qtb3ywp1qad6",
+    "url": "https://bhuntr.com/tw/competitions/de3vo3qtb3ywp1qad6",
+    "id": "01b2dcd8a9e9256d27347310d4dbe6d841c016e0",
+    "free": false,
+    "added": "2026-12-07",
+    "img": null,
+    "deadline": "2026-12-25"
   }
 ]
